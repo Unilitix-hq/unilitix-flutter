@@ -1,3 +1,21 @@
+## 3.1.0
+
+SDK contract 1.5.0.
+
+### Changed
+- **`maskImages` now defaults to `true`.** Session replay blacks out image
+  widgets (`Image`, `RawImage`, `CircleAvatar`, `FadeInImage` and the
+  recognised third-party ones) in screenshots and marks them masked in
+  snapshots unless the app says otherwise. Before, images were captured
+  unless the app opted in, so a photo of an ID document, a bank card or a
+  face shown in the app ended up in replay.
+  - To keep an image visible, wrap it in `UnilitixUnmasked`.
+  - To go back to the old behaviour for the whole app, pass
+    `maskImages: false`. Do that only if no screen shows personal images.
+  - Nothing else changes; text and input masking are as before. The native
+    SDK versions are the same as in 3.0.0: the Flutter SDK passes the setting
+    to them.
+
 ## 3.0.0
 
 **The Flutter SDK is now a thin wrapper over the native Unilitix SDKs**

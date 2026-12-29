@@ -6,7 +6,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-const String behaviourContractVersion = '1.4.0';
+const String behaviourContractVersion = '1.5.0';
 const List<String> behaviourSteps = [
   'init',
   'track',

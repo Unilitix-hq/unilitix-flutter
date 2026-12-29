@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'unilitix'
-  s.version          = '3.0.0'
+  s.version          = '3.1.0'
   s.summary          = 'African-first mobile UX analytics for Flutter.'
   s.description      = 'Unilitix Flutter SDK — a thin wrapper over the native UnilitixCore engine.'
   s.homepage         = 'https://unilitix.com'

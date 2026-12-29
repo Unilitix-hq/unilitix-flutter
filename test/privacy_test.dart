@@ -25,12 +25,12 @@ void main() {
   });
 
   group('UnilitixConfig privacy defaults', () {
-    test('text redaction and screenshot masking are on by default', () {
+    test('text, image and screenshot masking are on by default', () {
       const cfg = UnilitixConfig(apiKey: 'k');
       expect(cfg.maskAllText, isTrue);
       expect(cfg.maskScreenshots, isTrue);
-      expect(cfg.maskImages, isFalse);
-      expect(cfg.copyWith(maskImages: true).maskImages, isTrue);
+      expect(cfg.maskImages, isTrue);
+      expect(cfg.copyWith(maskImages: false).maskImages, isFalse);
     });
   });
 

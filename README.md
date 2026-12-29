@@ -1,6 +1,6 @@
 # Unilitix Flutter SDK
 
-**Version:** 3.0.0 · [pub.dev](https://pub.dev/packages/unilitix) · [GitHub](https://github.com/unilitix/unilitix-flutter)
+**Version:** 3.1.0 · [pub.dev](https://pub.dev/packages/unilitix) · [GitHub](https://github.com/unilitix/unilitix-flutter)
 
 Unilitix is a mobile analytics SDK built for African markets. It captures session replays, screen flows, custom events, and user identity — with offline-first data delivery and Africa-specific context (network type, carrier, power outage correlation).
 
@@ -29,6 +29,7 @@ and masked replay of the widget tree. Upgrading from 2.x? Read
 
 | unilitix (Flutter) | Android SDK (Maven Central) | iOS (UnilitixCore, vendored in the pod) |
 |---|---|---|
+| 3.1.0 | `com.unilitix:unilitix-android:1.11.2` | 0.8.0 |
 | 3.0.0 | `com.unilitix:unilitix-android:1.11.2` | 0.8.0 |
 
 The Android SDK comes from Maven Central through Gradle; nothing to add if
@@ -46,7 +47,7 @@ Or add manually to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  unilitix: ^3.0.0
+  unilitix: ^3.1.0
 ```
 
 Then run:
@@ -344,7 +345,9 @@ UnilitixPrivate(child: BalanceChart())
   Android. On iOS taps are recorded by UnilitixCore, which cannot see Flutter
   widgets: use `autoTrackTaps: false` on screens where tap positions are
   sensitive (PIN pads), or keep such input in a native view.
-- **Images** can be blacked out with `maskImages: true` (off by default).
+- **Images** are blacked out by default (`maskImages: true`, since 3.1.0). Wrap an
+  image in `UnilitixUnmasked` to keep it visible, or set `maskImages: false` if
+  no screen shows personal images.
 - If the SDK cannot compute the mask regions for a frame, the frame is dropped
   rather than sent unmasked.
 
@@ -355,7 +358,7 @@ await Unilitix.init(
     maskAllText: true,        // redact all text in snapshots and screenshots (default)
     maskInputs: true,         // mask TextField content (default)
     maskScreenshots: true,    // paint over masked regions in screenshots (default)
-    maskImages: false,        // black out images
+    maskImages: true,         // black out images (default)
     replaySampleRate: 1.0,    // fraction of sessions with replay; 0 disables it
   ),
 );

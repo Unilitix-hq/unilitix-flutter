@@ -1,6 +1,6 @@
 # SDK behaviour fixtures — runner contract
 
-Cross-platform conformance cases for the Unilitix SDKs (contract **1.4.0**).
+Cross-platform conformance cases for the Unilitix SDKs (contract **1.5.0**).
 Each case drives an SDK through a fixed vocabulary of steps against a **fake
 transport**, a **fake clock** and a **fake device**, and checks the HTTP
 requests the SDK sent and the state it reports. Every SDK implements one
@@ -15,7 +15,7 @@ writes a typed loader per language:
 | unilitix-android | `api/sdk/kotlin/BehaviourFixtures.kt` | `api/sdk/behaviour/` → `unilitix-sdk/src/test/resources/behaviour/` |
 | unilitix_flutter | `api/sdk/dart/behaviour_fixtures.dart` | `api/sdk/behaviour/` → `test/behaviour/` |
 | unilitix-react-native | `api/sdk/ts/behaviourFixtures.ts` | `api/sdk/behaviour/` → `src/__tests__/behaviour/` |
-| unilitix-ios | `api/sdk/swift/BehaviourFixtures.swift` | `api/sdk/behaviour/` → `Tests/UnilitixCoreTests/Resources/behaviour/` |
+| unilitix-ios | `api/sdk/swift/BehaviourFixtures.swift` | `api/sdk/behaviour/` → `Tests/UnilitixCoreTests/Fixtures/behaviour/` |
 
 Loaders read the files, apply harness defaults, filter by platform, split each
 step into `(action, args)` and provide `decodeInput` and `substitute` (below).

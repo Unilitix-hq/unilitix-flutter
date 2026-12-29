@@ -69,7 +69,11 @@ class UnilitixConfig {
   final bool maskAllText;
 
   /// Black out image widgets (Image, RawImage, CircleAvatar, FadeInImage) in
-  /// screenshots and mark them masked in snapshots. Off by default.
+  /// screenshots and mark them masked in snapshots. On by default (since
+  /// 3.1.0; off before), so photos of documents, cards and faces are not
+  /// captured unless the app decides they may be. Keep one image visible by
+  /// wrapping it in [UnilitixUnmasked]; turn this off only when the app's
+  /// images hold nothing personal.
   final bool maskImages;
 
   /// Paint an opaque box over every [UnilitixPrivate] subtree (and images when
@@ -151,7 +155,7 @@ class UnilitixConfig {
     this.debug = false,
     this.maskInputs = true,
     this.maskAllText = true,
-    this.maskImages = false,
+    this.maskImages = true,
     this.maskScreenshots = true,
     this.replaySampleRate = 1.0,
     this.captureSnapshots = true,

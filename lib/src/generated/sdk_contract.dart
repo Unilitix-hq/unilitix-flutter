@@ -3,7 +3,7 @@
 
 /// The Unilitix SDK contract (see sdk-contract.md in the api repo).
 abstract final class SdkContract {
-  static const String version = '1.4.0';
+  static const String version = '1.5.0';
   static const List<String> eventTypes = [
     'SESSION_START',
     'TAP',
@@ -227,7 +227,7 @@ abstract final class SdkContract {
     'sessionTimeoutSeconds': 1800,
     'maskInputs': true,
     'maskAllText': true,
-    'maskImages': false,
+    'maskImages': true,
     'maskScreenshots': true,
     'replaySampleRate': 1.0,
     'captureSnapshots': true,

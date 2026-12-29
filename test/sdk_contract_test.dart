@@ -90,8 +90,8 @@ bool _nativeVector(String name, String? stack) =>
 
 void main() {
   group('SdkContract', () {
-    test('the generated constants are contract 1.4.0', () {
-      expect(SdkContract.version, '1.4.0');
+    test('the generated constants are contract 1.5.0', () {
+      expect(SdkContract.version, '1.5.0');
     });
 
     test('every config default matches the contract', () {

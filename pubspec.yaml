@@ -3,7 +3,7 @@ description: >-
   African-first mobile UX analytics for Flutter on Android and iOS: sessions,
   screens, events, crashes and masked session replay, on the native
   Unilitix SDKs.
-version: 3.0.0
+version: 3.1.0
 homepage: https://unilitix.com
 repository: https://github.com/Unilitix-hq/unilitix-flutter
 issue_tracker: https://github.com/Unilitix-hq/unilitix-flutter/issues
